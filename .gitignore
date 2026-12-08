@@ -26,4 +26,6 @@ Thumbs.db
 # Helper / Generator Scripts
 generate_excel.py
 **/generate_excel.py
+local_sync_util.py
+**/local_sync_util.py
 

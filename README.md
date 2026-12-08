@@ -27,6 +27,11 @@ Repositori portofolio komprehensif yang menampilkan implementasi **Data Mining, 
 * **Metode:** Studi komparasi Ridge Regression vs Random Forest Regressor dengan uji normalitas galat residu.
 * **Performa:** **$R^2$: 0.9843**, MAE: $1,248.
 
+### 4. [Customer Review Sentiment & Complaint Analysis (UMKM / Toko Online)](./08-text-mining-nlp/customer-review-sentiment-analysis/)
+* **Konteks Bisnis:** Membantu penjual awam dan UMKM menganalisis ribuan ulasan pembeli secara otomatis untuk mendeteksi sentimen serta topik keluhan utama (*kemasan rusak*, *pengiriman lambat*, *salah varian*).
+* **Metode:** Normalisasi bahasa gaul/singkatan Bahasa Indonesia, TF-IDF (unigram + bigram), dan perbandingan model Naive Bayes, Linear SVC, serta Logistic Regression.
+* **Performa:** **Accuracy: 97.00%**, Macro F1-Score: **0.9606**.
+
 ---
 
 ## Kurikulum & Struktur Modul
@@ -40,6 +45,7 @@ Repositori portofolio komprehensif yang menampilkan implementasi **Data Mining, 
 | **05** | [Unsupervised Learning](./05-unsupervised-learning/) | Customer behavioral clustering | K-Means Clustering, Elbow Method | [Mall Segmentation](./05-unsupervised-learning/customer-segmentation-kmeans/) |
 | **06** | [Deep Learning Fundamentals](./06-deep-learning-fundamentals/) | Neural network classification | Multi-Layer Perceptron (MLP) | [MNIST Digits](./06-deep-learning-fundamentals/mnist-digit-recognition/) |
 | **07** | [End-to-End Case Studies](./07-end-to-end-case-studies/) | Relational merge, domain engineering & imbalanced target | Random Forest with Balanced Weighting | [Credit Risk Assessment](./07-end-to-end-case-studies/credit-risk-assessment/) |
+| **08** | [Text Mining & NLP](./08-text-mining-nlp/) | Indonesian text normalization, TF-IDF, sentiment & complaint mining | Multinomial NB, Linear SVC, Logistic Regression | [Customer Review Sentiment](./08-text-mining-nlp/customer-review-sentiment-analysis/) |
 | **Demo** | [Interactive Web App](./demo/) | Real-time Machine Learning model serving | Streamlit, UI Inference Dashboard | [Credit Decision Engine](./demo/app.py) |
 
 ---
